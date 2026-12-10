@@ -1,1 +1,2 @@
-select * from company_dim;
+select job_country
+from job_postings_fact;
