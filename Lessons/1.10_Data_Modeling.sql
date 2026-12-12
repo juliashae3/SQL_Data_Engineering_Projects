@@ -1,3 +1,2 @@
-select *
-from information_schema.tables
-where table_catalog='data_jobs';
+select distinct job_title_short
+from job_postings_fact; 
